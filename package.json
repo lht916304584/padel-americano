@@ -1,0 +1,54 @@
+{
+  "name": "padel-americano",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript scheduler & live standings engine for Padel Americano, Padel Mexicano, Pickleball Rotating Doubles, Berger Round-Robin, and Swiss tournaments.",
+  "license": "MIT",
+  "author": "CourtBracket Engineering (https://courtbracket.com)",
+  "homepage": "https://courtbracket.com/padel-americano-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lht916304584/padel-americano.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lht916304584/padel-americano/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "test": "node --test ./test/padel-americano.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "padel",
+    "padel-americano",
+    "padel-mexicano",
+    "americano-tournament",
+    "mexicano-tournament",
+    "pickleball",
+    "round-robin",
+    "berger-tables",
+    "swiss-tournament",
+    "whist-tournament",
+    "tournament-scheduler",
+    "bracket-generator"
+  ]
+}
