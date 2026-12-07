@@ -141,3 +141,56 @@ Need QR-shared live court scoring, TV leaderboard mode, or instant PDF/CSV sched
 ## License
 
 MIT © [CourtBracket](https://courtbracket.com)
+
+
+---
+
+## Ready-to-Use Padel Americano Schedules (Printable & Zero-Repeat-Partner)
+
+Need a schedule for club night right now without writing code? Copy any of the verified rotation tables below, or open the interactive browser version on [**CourtBracket**](https://courtbracket.com/padel-americano-generator?utm_source=github&utm_medium=readme) to add player names, print a clean PDF, cast a Live Clubhouse TV leaderboard, and let courts enter scores via 4-digit PIN QR code.
+
+### 8 Players · 2 Courts · 7 Rounds (Exact `Whist(8)` — 0 Repeat Partners)
+
+| Round | Court 1 | Court 2 |
+| :---: | :---: | :---: |
+| R1 | **P8 + P1** vs **P3 + P7** | **P2 + P4** vs **P5 + P6** |
+| R2 | **P8 + P2** vs **P4 + P1** | **P3 + P5** vs **P6 + P7** |
+| R3 | **P8 + P3** vs **P5 + P2** | **P4 + P6** vs **P7 + P1** |
+| R4 | **P8 + P4** vs **P6 + P3** | **P5 + P7** vs **P1 + P2** |
+| R5 | **P8 + P5** vs **P7 + P4** | **P6 + P1** vs **P2 + P3** |
+| R6 | **P8 + P6** vs **P1 + P5** | **P7 + P2** vs **P3 + P4** |
+| R7 | **P8 + P7** vs **P2 + P6** | **P1 + P3** vs **P4 + P5** |
+
+👉 [**Open interactive 8-player Padel Americano sheet (Free forever)**](https://courtbracket.com/padel-americano/8-player?utm_source=github&utm_medium=readme)
+
+### 12 Players · 3 Courts · 11 Rounds (Full Club Rotation)
+
+| Round | Court 1 | Court 2 | Court 3 |
+| :---: | :---: | :---: | :---: |
+| R1 | **P1 + P2** vs **P3 + P4** | **P5 + P6** vs **P7 + P8** | **P9 + P10** vs **P11 + P12** |
+| R2 | **P7 + P2** vs **P10 + P12** | **P3 + P5** vs **P9 + P4** | **P11 + P1** vs **P8 + P6** |
+| R3 | **P8 + P2** vs **P9 + P7** | **P5 + P10** vs **P1 + P3** | **P12 + P4** vs **P6 + P11** |
+| R4 | **P4 + P1** vs **P12 + P7** | **P9 + P5** vs **P10 + P6** | **P3 + P2** vs **P8 + P11** |
+| R5 | **P8 + P5** vs **P12 + P2** | **P3 + P10** vs **P6 + P4** | **P11 + P9** vs **P7 + P1** |
+| R6 | **P4 + P10** vs **P9 + P8** | **P6 + P1** vs **P2 + P5** | **P11 + P7** vs **P12 + P3** |
+| R7 | **P9 + P3** vs **P8 + P12** | **P10 + P11** vs **P5 + P1** | **P2 + P4** vs **P6 + P7** |
+| R8 | **P6 + P3** vs **P7 + P10** | **P2 + P9** vs **P5 + P11** | **P8 + P4** vs **P12 + P1** |
+| R9 | **P9 + P1** vs **P3 + P7** | **P11 + P4** vs **P10 + P8** | **P12 + P5** vs **P2 + P6** |
+| R10 | **P12 + P9** vs **P1 + P10** | **P5 + P6** vs **P8 + P3** | **P11 + P2** vs **P4 + P7** |
+| R11 | **P11 + P3** vs **P10 + P2** | **P6 + P12** vs **P1 + P8** | **P7 + P9** vs **P5 + P4** |
+
+👉 [**Open interactive 12-player Padel Americano sheet with QR court scoring**](https://courtbracket.com/padel-americano/12-player?utm_source=github&utm_medium=readme)
+
+### 16 Players · 4 Courts · 7 Rounds (2-Hour Club Social)
+
+| Round | Court 1 | Court 2 | Court 3 | Court 4 |
+| :---: | :---: | :---: | :---: | :---: |
+| R1 | **P1 + P2** vs **P3 + P4** | **P5 + P6** vs **P7 + P8** | **P9 + P10** vs **P11 + P12** | **P13 + P14** vs **P15 + P16** |
+| R2 | **P7 + P1** vs **P8 + P2** | **P13 + P15** vs **P5 + P4** | **P11 + P10** vs **P16 + P14** | **P6 + P3** vs **P9 + P12** |
+| R3 | **P10 + P5** vs **P3 + P2** | **P7 + P16** vs **P1 + P9** | **P6 + P14** vs **P4 + P13** | **P15 + P12** vs **P8 + P11** |
+| R4 | **P7 + P5** vs **P11 + P16** | **P13 + P6** vs **P10 + P3** | **P9 + P8** vs **P4 + P2** | **P12 + P1** vs **P15 + P14** |
+| R5 | **P4 + P16** vs **P3 + P12** | **P8 + P1** vs **P5 + P13** | **P6 + P2** vs **P15 + P11** | **P9 + P7** vs **P14 + P10** |
+| R6 | **P6 + P8** vs **P16 + P3** | **P4 + P15** vs **P10 + P7** | **P12 + P14** vs **P2 + P5** | **P11 + P9** vs **P1 + P13** |
+| R7 | **P9 + P3** vs **P15 + P8** | **P4 + P10** vs **P11 + P5** | **P13 + P16** vs **P2 + P7** | **P1 + P14** vs **P6 + P12** |
+
+👉 [**Open interactive 16-player Padel Americano sheet with Live TV leaderboard**](https://courtbracket.com/padel-americano/16-player?utm_source=github&utm_medium=readme)
